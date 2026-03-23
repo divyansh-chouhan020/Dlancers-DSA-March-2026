@@ -1,0 +1,14 @@
+# Compiled files
+*.exe
+*.out
+*.o
+*.obj
+
+# Debug files
+*.pdb
+*.ilk
+
+# Visual Studio
+.vscode/
+*.vcxproj*
+*.sln
